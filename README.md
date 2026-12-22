@@ -1,6 +1,17 @@
 # Relay IT Helpdesk
 
-Relay is a PHP and MySQL ticketing system for a small IT support team. Employees submit issues, follow the conversation and reopen a ticket if a fix fails. An administrator manages the queue and records how each issue was resolved.
+Relay is a PHP and MySQL ticketing system for small IT teams. Employees can report issues and follow their own requests. IT administrators manage a shared queue, set priorities and record how they resolved each issue.
+
+[Run locally](#run-locally) · [Try the workflow](#try-the-workflow) · [Source guide](#source-guide)
+
+![Relay support queue in light mode showing three open tickets, two in progress and two resolved](screenshots/dashboard-light.webp)
+
+<details>
+<summary>View the same queue in dark mode</summary>
+
+![Dark mode showing the same seven tickets with category filters, priority indicators and status labels](screenshots/dashboard-dark.webp)
+
+</details>
 
 ## How it works
 
@@ -12,6 +23,12 @@ Relay is a PHP and MySQL ticketing system for a small IT support team. Employees
 | Reopen a resolved ticket by replying | Track open, in-progress and resolved counts |
 
 Both views support light and dark themes. JavaScript saves the theme in the browser’s `localStorage` so the choice survives a refresh. The preference belongs to that browser profile.
+
+### When a fix fails
+
+In the example below, an employee reports that several laptop keys have stopped working. IT marks ticket **IT-0007** as high priority, replaces the keyboard and records the fix. When the problem returns, the employee’s reply reopens the same ticket. The technician can see what was tried without asking the employee to repeat the report.
+
+![Ticket IT-0007 showing the original report, the technician’s updates, the resolution and the employee’s follow-up that reopened the ticket](screenshots/ticket-history.webp)
 
 ## Run locally
 
